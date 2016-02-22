@@ -1,6 +1,8 @@
 # Print Initials
 
-Write a program that receives your first name and last name and prints your initials
+Write a program that receives your first name and last name and prints your initials.
+
+Notice that this application should work on any name and not only on yours...
 
 For example, for input _"Itai Agmon"_ print _"IA"_
 
@@ -12,9 +14,8 @@ public class CalculateInitials {
 		String name = "David Ben Gurion";
 		StringBuilder initials = new StringBuilder();
 		
-                // Your code here
-                
-                System.out.println("Initials" + initials); //DBG
+        // Your code here 
+        System.out.println("Initials" + initials); //DBG
 		
 	}
 
