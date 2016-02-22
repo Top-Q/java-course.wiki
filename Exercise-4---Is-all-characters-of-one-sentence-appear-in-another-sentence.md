@@ -4,12 +4,14 @@ You are given two strings that represents two sentences. Write a program that ch
 
 Print a proper message for each one of the cases.
 
+For example, if the long sentence is "The weather is awesome today" and the short sentence is "do it", the result should be that all characters are included. but if the shorter sentence is "Such a buzz", the result should be that the characters are not included.
+ 
 ~~~~~ Java
 public class FindCharactersInSentence {
 
 	public static void main(String[] args) {
-		String longSentence = "I like to move it, move it";
-		String shortSentence = "kmv";
+		String longSentence = "The weather is awesome today";
+		String shortSentence = "do it";
 
 		boolean found = false;
 		for (char c0 : shortSentence.toCharArray()) {
