@@ -4,7 +4,7 @@ Write a program that receives your first name and last name and prints your init
 
 For example, for input _"Itai Agmon"_ print _"IA"_
 
-**Hint: **
+**Hint:**
 You can use:
 
 ~~~~ Java
