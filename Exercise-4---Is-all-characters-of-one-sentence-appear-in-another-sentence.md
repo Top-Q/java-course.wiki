@@ -14,18 +14,11 @@ public class FindCharactersInSentence {
 		String shortSentence = "do it";
 
 		boolean found = false;
-		for (char c0 : shortSentence.toCharArray()) {
-			for (char c1 : longSentence.toCharArray()) {
-				found = false;
-				if (c0 == c1) {
-					found = true;
-					break;
-				}
-			}
-			if (!found) {
-				break;
-			}
-		}
+        for (char c0 : shortSentence.toCharArray()) {
+
+                // Your code here
+
+        }
 		if (found) {
 			System.out.println("All the sentence '" + shortSentence + "' characters are found in the sentence '"
 					+ longSentence + "'");
