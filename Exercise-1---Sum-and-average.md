@@ -3,12 +3,11 @@
 Write a program that receives array and prints the sum and average of the array values.
 
 ```` Java
-public class CalculateArrayAverageExample {
+public class CalculateArrayAverageAndSum {
  
         public static void main(String[] args) {
-               
-                //define an array
-                int[] numbers = new int[]{10,20,15,25,16,60,100};
+
+                int[] numbers = new int[]{12,340,23,745,223,2,11};
                
                 /*
                  * Average value of array elements would be
