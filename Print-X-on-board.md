@@ -21,6 +21,9 @@ Change it to print the character 'x' as shown in the following diagram:
  x  o  o  o  x 
 ~~~~
 
+**Note:**
+Make sure that your code will support various sizes of boards, as long as the size is an odd number
+
 **Hint**
 
 It is best to use nested loops. e.g.:
