@@ -23,7 +23,7 @@ Change it to print the character 'x' as shown in the following diagram:
 
 **Hint**
 
-It is best to use nested loops. e.g:
+It is best to use nested loops. e.g.:
 ~~~~~ Java
 		for (int x = 0; x < 5; x++) {
 			for (int y = 0; y < 5; y++) {
