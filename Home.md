@@ -12,5 +12,7 @@
 
 * [[Print X on board|Print-X-on-board]] 
 
-* [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]] 
+* [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]]
+
+* [[Simple calculator|Simple-calculator]]
 
