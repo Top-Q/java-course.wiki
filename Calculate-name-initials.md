@@ -12,10 +12,10 @@ public class CalculateInitials {
 	public static void main(String[] args) {
 		// Do it using capital letters
 		String name = "David Ben Gurion";
-		StringBuilder initials = new StringBuilder();
+		
 		
         // Your code here 
-        System.out.println("Initials" + initials); //DBG
+
 		
 	}
 
@@ -25,5 +25,5 @@ public class CalculateInitials {
 You can use:
 
 ~~~~ Java
-Character.isUpperCase(char c);
+name.charAt(int index);
 ~~~~
