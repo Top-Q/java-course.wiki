@@ -2,8 +2,8 @@
 
 Implement an e-book reader with the following entities:
 
-### Book
-Book has the following members:
+### EBook
+EBook has the following members:
 * title
 * author
 * numOfPages
@@ -23,28 +23,6 @@ Epub is another e-book format. It has the ability to fix the layout width, so it
 * fixedWidth
 
 
-~~~~Java
-public class EpubBook extends EBook {
-
-	private int fixedWidth;
-	
-	public EpubBook(String title, String author, int numOfPages) {
-		super(title, author, numOfPages);
-	}
-
-	public int getFixedWidth() {
-		return fixedWidth;
-	}
-
-	public void setFixedWidth(int fixedWidth) {
-		this.fixedWidth = fixedWidth;
-	}
-	
-	
-
-}
-~~~~
-
 ### EBookReader
 The class represents the actual reader. The reader can keep 10 books, no matter from what type.
 In addition, it should provide the following methods:
@@ -53,4 +31,29 @@ In addition, it should provide the following methods:
 
 
 ### MyEBookApplication
-This is the class that should contain the _main_ method. Use it to test you classes, add a 
+This is the class that should contain the _main_ method. Use it to test your classes.
+Following you can find a suggested implementation:
+
+~~~~ Java
+	public static void main(String[] args) {
+		EBookReader reader = new EBookReader();
+
+		EpubBook epBook = new EpubBook("Harry Potter and the Cursed Child", "J.K Rolling", 312);
+		epBook.setFixedWidth(28);
+		reader.addBook(epBook);
+
+		epBook = new EpubBook("When Breath Becomes Air", "Paul Kalanithi", 390);
+		reader.addBook(epBook);
+
+		MobiBook mBook = new MobiBook("To Kill a Mockingbird", "Harper Lee", 213);
+		reader.addBook(mBook);
+
+		mBook = new MobiBook("Me Before You", "Jojo Moyes", 142);
+		mBook.setCompressed(true);
+		reader.addBook(mBook);
+		
+		EBook book = reader.getBookByTitle("To Kill a Mockingbird");
+		System.out.println(book.getAuthor());
+	}
+
+~~~~
