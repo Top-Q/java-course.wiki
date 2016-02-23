@@ -1,4 +1,4 @@
-# Print Initials
+# Calculate name Initials
 
 Write a program that receives your first name and last name and prints your initials.
 
