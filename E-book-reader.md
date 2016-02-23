@@ -51,9 +51,24 @@ Following you can find a suggested implementation:
 		mBook = new MobiBook("Me Before You", "Jojo Moyes", 142);
 		mBook.setCompressed(true);
 		reader.addBook(mBook);
-		
+
 		EBook book = reader.getBookByTitle("To Kill a Mockingbird");
-		System.out.println(book.getAuthor());
+		System.out.println("Author of '" + book.getTitle() + "' is: " + book.getAuthor());
+
+		book.forward();
+		book.forward();
+		System.out.println("Current page: " + book.getCurrentPage());
+
+		book.back();
+		System.out.println("Current page: " + book.getCurrentPage());
 	}
 
+~~~~
+
+The output should be:
+
+~~~~
+Author of 'To Kill a Mockingbird' is: Harper Lee
+Current page: 2
+Current page: 1
 ~~~~
