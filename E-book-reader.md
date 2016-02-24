@@ -15,7 +15,9 @@ In addition, it has the following methods
 * All the appropriate getters and setters
 
 ### Mobi book
-Mobi is one of the e-book available formats. The Mobi format allows users to compress the book data, so the class that represents it should have an additional field from type boolean
+Mobi is one of the e-book available formats.
+
+Object from type MobiBook, will have all the properties of an EBook but the Mobi format allows users to compress the book data, so the class that represents it should have an additional field from type boolean
 * compressed
 
 ### Epub book
