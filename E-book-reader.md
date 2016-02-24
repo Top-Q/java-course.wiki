@@ -26,7 +26,7 @@ Epub is another e-book format. It has the ability to fix the layout width, so it
 
 
 ### EBookReader
-The class represents the actual reader. The reader can keep 10 books, no matter from what type.
+The class represents the actual reader. The reader can keep 100 books, no matter from what type.
 In addition, it should provide the following methods:
 * Add book - This method will add another book (no matter what is the format), to the reader
 * Get book by title - This method will receive a book title as parameter and will return the instance of the book with the same title. If no book was found with the given title, the method will return _null_
