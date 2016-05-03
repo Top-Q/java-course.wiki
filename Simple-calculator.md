@@ -29,3 +29,10 @@ System.out.println("This is what you wrote: " + s);
 scanner.close();
 
 ~~~~~
+
+To parse the integer value from a string use:
+
+~~~~~ Java
+
+int numValue = Integer.parseInt("12");
+~~~~~~
