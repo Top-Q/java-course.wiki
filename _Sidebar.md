@@ -1,0 +1,23 @@
+# Basic Java Course
+
+## Exercises
+
+### The Language Basics
+
+* [[Sum and average of array|Sum-and-average-of-array]] 
+
+* [[Reverse string|Reverse-string]] 
+
+* [[Calculate name initials|Calculate-name-initials]] 
+
+* [[Print X on board|Print-X-on-board]] 
+
+* [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]]
+
+* [[Simple calculator|Simple-calculator]]
+
+### Object Oriented Concepts
+
+* [[Create Car Class|Create-Car-Class]]
+
+* [[E-Book reader|E-book-reader]]
