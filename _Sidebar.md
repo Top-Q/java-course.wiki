@@ -18,6 +18,6 @@
 
 ### Object Oriented Concepts
 
-* [[Create Car Class|Create-Car-Class]]
+* [[Garage Management System|Garage-Management-System]]
 
 * [[E-Book reader|E-book-reader]]
