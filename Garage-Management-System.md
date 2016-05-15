@@ -2,31 +2,48 @@
 
 Model your car using the object oriented methodology
 
+## Car
 First create an abstract car the your car will inherit from. The car should have:
 * Engine
 * Wheels
 * Seats
-* Gear Type
+* Gear Type - Implement as enum
 * Doors
 * Max speed
-* Manufacture
+* Manufacture - Implement as enum
 * Model name
+
 * Gear state
 * Speed
 
-The car should have some methods like:
+The car should have expose a few methods like:
 * Accelerate
 * Brake
 * Shift gear
 * And more....
 
-Think about other classes that the car class will make us of (e.g. Engine)
+Implement setters and getters for all the required properties
+Implement constructor(s)
+
+## Engine
+Implement an engine class. Engine can be DIESEL, GASOLINE_95, GASOLINE_98, GAS, ELECTRIC
+
+It should also have the following properties:
+
+* Volume
+* Horse power
+* serial number
+
+## Private Car
+
+Implement a private car class that will inherit from the Car class
+
+## Track
+Implement a track class that will inherit from the Car class. It should have the following properties:
+
+* maxWeight
+* loadWeight
 
 
-Implement also private car and a track
-
-
-
-Implement method like:
-
-
+## Garage Management
+Implement a garage management class that will make use of the classes you have just implemented.
