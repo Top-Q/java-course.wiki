@@ -1,6 +1,6 @@
 # Create Car Class
 
-Model your car using the object oriented methodology
+Implement a car management system using object oriented methodology
 
 ## Car
 First create an abstract car the your car will inherit from. The car should have:
@@ -12,14 +12,13 @@ First create an abstract car the your car will inherit from. The car should have
 * Max speed
 * Manufacture - Implement as enum
 * Model name
-
 * Gear state
 * Speed
 
 The car should have expose a few methods like:
-* Accelerate
-* Brake
-* Shift gear
+* Accelerate - Affects the car speed
+* Brake - Affects the car speed
+* Shift gear - Affects the gear state
 * And more....
 
 Implement setters and getters for all the required properties
@@ -42,7 +41,7 @@ Implement a private car class that will inherit from the Car class
 Implement a track class that will inherit from the Car class. It should have the following properties:
 
 * maxWeight
-* loadWeight
+* currentLoadWeight
 
 
 ## Garage Management
