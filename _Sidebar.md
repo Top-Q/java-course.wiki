@@ -16,6 +16,8 @@
 
 * [[Simple calculator|Simple-calculator]]
 
+* [[Guessing Game|Guessing-Game]]
+
 ### Object Oriented Concepts
 
 * [[Garage Management System|Garage-Management-System]]
