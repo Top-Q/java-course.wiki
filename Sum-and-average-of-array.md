@@ -1,5 +1,6 @@
 # Sum and average
 
+
 Write a program that receives array and prints the sum and average of the array values.
 
 ```` Java
@@ -23,3 +24,9 @@ public class CalculateArrayAverageAndSum {
  
 
 ````
+
+
+*Topics covered*
+
+* Arrays
+* Operators
