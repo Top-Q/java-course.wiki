@@ -19,7 +19,7 @@
 
 #### Strings
 
-* [[Check if Palindrome|Check-if-Palindrome]]
+* [[Check if palindrome|Check-if-palindrome]]
 
 * [[Reverse string|Reverse-string]] 
 
