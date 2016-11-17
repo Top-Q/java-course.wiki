@@ -29,3 +29,11 @@ What's up dock? -> wso huc apk td
 Over the edge -> otd vhg eee re 
 william hill -> wii ial lml lh
 ````
+
+*Tips*
+
+To round up a number:
+
+```` Java
+int result = (int)Math.ceil(8.2); // 9
+````
