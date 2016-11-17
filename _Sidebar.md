@@ -27,9 +27,13 @@
 
 * [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]]
 
-### Collections
+#### Collections
 
 * [[Reverse a list|Reverse-a-list]]
+
+#### Final
+
+* [[Simple encoding|Simple-encoding]]
 
 ### Object Oriented Concepts
 
