@@ -8,8 +8,6 @@ Write a guessing game where the user has to guess a secret number. After every g
 **Reading input from the user**
 
 ````Java
-package com;
-
 import java.util.Scanner;
 
 public class GuessingGame {
