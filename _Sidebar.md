@@ -18,6 +18,8 @@
 
 * [[Guessing Game|Guessing-Game]]
 
+* [[Reverse a list|Reverse-a-list]]
+
 ### Object Oriented Concepts
 
 * [[Garage Management System|Garage-Management-System]]
