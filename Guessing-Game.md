@@ -8,12 +8,26 @@ Write a guessing game where the user has to guess a secret number. After every g
 **Reading input from the user**
 
 ````Java
+package com;
+
+import java.util.Scanner;
+
+public class GuessingGame {
+	
+	public static void main(String[] args) {
+		int secretNum = 1 + (int)(Math.random() * 10);
 		Scanner scanner = new Scanner(System.in);
 		System.out.println("Write you guess");
-		String s = scanner.nextLine();
-		System.out.println("Your guess is: " + s);
+		String input = scanner.nextLine();
 
+		
+		// You code
+		
+		
 		// Closing the scanner
 		scanner.close();
+	}
+	
+}
 
 ````
