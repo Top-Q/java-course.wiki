@@ -19,6 +19,8 @@
 
 #### Strings
 
+* [[Check if Palindrome|Check-if-Palindrome]]
+
 * [[Reverse string|Reverse-string]] 
 
 * [[Calculate name initials|Calculate-name-initials]] 
