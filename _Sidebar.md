@@ -8,14 +8,14 @@
 
 * [[Simple calculator|Simple-calculator]]
 
+#### Arrays
+
+* [[Sum and average of array|Sum-and-average-of-array]] 
+
 #### Flow Control
 
 * [[Guessing Game|Guessing-Game]]
 * [[Print X on board|Print-X-on-board]] 
-
-#### Arrays
-
-* [[Sum and average of array|Sum-and-average-of-array]] 
 
 #### Strings
 
