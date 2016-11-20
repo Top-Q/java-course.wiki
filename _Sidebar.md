@@ -7,6 +7,7 @@
 #### Operators
 
 * [[Simple calculator|Simple-calculator]]
+* [[Guessing Game|Guessing-Game]]
 
 #### Arrays
 
@@ -14,7 +15,6 @@
 
 #### Flow Control
 
-* [[Guessing Game|Guessing-Game]]
 * [[Print X on board|Print-X-on-board]] 
 
 #### Strings
