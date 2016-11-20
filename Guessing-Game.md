@@ -15,7 +15,7 @@ public class GuessingGame {
 	public static void main(String[] args) {
 		int secretNum = 1 + (int)(Math.random() * 10);
 		Scanner scanner = new Scanner(System.in);
-		System.out.println("Write you guess");
+		System.out.println("Write your guess");
 		String input = scanner.nextLine();
 
 		
