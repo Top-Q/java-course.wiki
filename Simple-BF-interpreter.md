@@ -30,9 +30,9 @@ public class BF {
 	public static void execute(String input) throws Exception {
 		char[] program = input.toCharArray();
 		int[] data = new int[100];
-		int counter = 0;
+		int dataPointer = 0;
 		int label = 0;
-		for (int i = 0; i < program.length; i++) {
+		for (int instructionPointer = 0; instructionPointer < program.length; instructionPointer++) {
                       // Your code here
 		}
 	}
