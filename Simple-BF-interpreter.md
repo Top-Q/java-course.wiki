@@ -1,6 +1,6 @@
 # Simple BF interpreter
 
-Write a BrainFuck programming language interpreter. The language consists of only eight simple commands and an instruction pointer, but it is fully Turing-complete.
+Write a BF programming language interpreter. The language consists of only eight simple commands and an instruction pointer, but it is fully Turing-complete.
 
 
 ````
