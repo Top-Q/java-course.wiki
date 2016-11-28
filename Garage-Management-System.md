@@ -15,7 +15,7 @@ First create an abstract car the your car will inherit from. The car should have
 * Gear state
 * Speed
 
-The car should have expose a few methods like:
+The car should expose a few methods like:
 * Accelerate - Affects the car speed
 * Brake - Affects the car speed
 * Shift gear - Affects the gear state
