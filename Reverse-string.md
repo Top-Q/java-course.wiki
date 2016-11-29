@@ -1,4 +1,4 @@
-# Reverse Sring
+# Reverse String
 
 Write a program that receives string and prints the string in reverse
 
