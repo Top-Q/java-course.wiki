@@ -27,19 +27,24 @@ For more information on the language refer to the [Wikipedia page](https://en.wi
 ```` Java
 public class BF {
 
-	public static void execute(String input) throws Exception {
-		char[] program = input.toCharArray();
-		int[] data = new int[100];
-		int dataPointer = 0;
-		int label = 0;
-		for (int instructionPointer = 0; instructionPointer < program.length; instructionPointer++) {
-                      // Your code here
-		}
-	}
+    public static void execute(String input) throws Exception {
+        char[] program = input.toCharArray();
+        int[] data = new int[100];
+        int dataPointer = 0;
+        int label = 0;
+        for (int instructionPointer = 0; instructionPointer < program.length; instructionPointer++) {
+        	switch (program[instructionPointer]) {
+        	case '>':
+        		dataPointer++;
+        		break;
+        	}
+        }
+    }
 
-	public static void main(String[] args) throws Exception{
-		BF.execute("++++++++++[>+++++++>++++++++++>+++>+<<<<-]>++.>+.+++++++..+++.>++.<<+++++++++++++++.>.+++.------.--------.>+.>.");
-	}
+    public static void main(String[] args) throws Exception{
+        BF.execute("++++++++++[>+++++++>++++++++++>+++>+<<<<-]>++.>+.+++++++..+++.>++.<<+++++++++++++++.>.+++.------.--------.>+.>.");
+    }
+}
 
 ````
 
