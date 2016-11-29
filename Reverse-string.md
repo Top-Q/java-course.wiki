@@ -4,7 +4,7 @@ Write a program that receives string and prints the string in reverse
 
 ~~~~ Java
 
-class ReverseString
+public class ReverseString
 {
    public static void main(String args[])
    {
