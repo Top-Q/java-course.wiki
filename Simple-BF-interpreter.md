@@ -58,5 +58,5 @@ int input = System.in.read();
 
 Write output to console
 ```` Java
-System.out.print((char)65); //A
+System.out.print((char)data[dataPointer]); //A
 ````
