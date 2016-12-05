@@ -18,6 +18,7 @@
 * [[Print X on board|Print-X-on-board]] 
 * [[CozaLozaWoza|CozaLozaWoza]]
 * [[Fibonacci|Fibonacci]]
+* [[Extract digits|Extract-digits]]
 
 #### Strings
 
