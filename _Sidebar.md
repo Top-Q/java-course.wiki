@@ -18,16 +18,14 @@
 * [[CozaLozaWoza|CozaLozaWoza]]
 * [[Guessing Game|Guessing-Game]]
 
-### Nested Loops
-
-* [[Print X on board|Print-X-on-board]] 
-
-#### Strings
-
+### Loops ans strings
 * [[Reverse string|Reverse-string]]
 * [[Check if palindrome|Check-if-palindrome]] 
 * [[Calculate name initials|Calculate-name-initials]] 
 * [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]]
+
+### Nested Loops
+* [[Print X on board|Print-X-on-board]] 
 
 #### Collections
 
