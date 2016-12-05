@@ -16,7 +16,7 @@
 * [[Extract digits|Extract-digits]]
 * [[Fibonacci|Fibonacci]]
 * [[CozaLozaWoza|CozaLozaWoza]]
-* [[Guessing Game|Guessing-Game]]
+* [[Guessing game|Guessing-Game]]
 
 ### Loops ans strings
 * [[Reverse string|Reverse-string]]
@@ -26,10 +26,10 @@
 
 ### Nested Loops
 * [[Print X on board|Print-X-on-board]]
-* [[Multiplication Table|Multiplication-Table]]
+* [[Multiplication table|Multiplication-Table]]
 
 ### Methods
-* [[Search-in-array|Search-in-array]]
+* [[Search in array|Search-in-array]]
 
 #### Collections
 * [[Reverse a list|Reverse-a-list]]
@@ -43,5 +43,5 @@
 
 * [[E-Book reader|E-book-reader]]
 * [[War card game|Simple-war-card-game]]
-* [[Garage Management System|Garage-Management-System]]
+* [[Garage management system|Garage-Management-System]]
 
