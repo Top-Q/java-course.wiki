@@ -28,6 +28,9 @@
 * [[Print X on board|Print-X-on-board]]
 * [[Multiplication Table|Multiplication-Table]]
 
+### Methods
+* [[Search-in-array|Search-in-array]]
+
 #### Collections
 * [[Reverse a list|Reverse-a-list]]
 
