@@ -30,6 +30,7 @@
 
 ### Methods
 * [[Search in array|Search-in-array]]
+* [[Arrays equality|Arrays-Equality]]
 
 #### Collections
 * [[Reverse a list|Reverse-a-list]]
