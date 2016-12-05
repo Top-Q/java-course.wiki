@@ -29,11 +29,10 @@
 * [[Multiplication Table|Multiplication-Table]]
 
 #### Collections
-
 * [[Reverse a list|Reverse-a-list]]
 
 #### Final
-
+* [[Hex2Bin|Hex2Bin]]
 * [[Simple encoding|Simple-encoding]]
 * [[Simple BF interpreter|Simple-BF-interpreter]]
 
