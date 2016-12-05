@@ -25,7 +25,8 @@
 * [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]]
 
 ### Nested Loops
-* [[Print X on board|Print-X-on-board]] 
+* [[Print X on board|Print-X-on-board]]
+* [[Multiplication Table|Multiplication-Table]]
 
 #### Collections
 
