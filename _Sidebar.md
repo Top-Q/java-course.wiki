@@ -17,6 +17,7 @@
 
 * [[Print X on board|Print-X-on-board]] 
 * [[CozaLozaWoza|CozaLozaWoza]]
+* [[Fibonacci|Fibonacci]]
 
 #### Strings
 
