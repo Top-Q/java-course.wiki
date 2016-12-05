@@ -4,30 +4,29 @@
 
 ### The Language Basics
 
-#### Operators
-
-* [[Simple calculator|Simple-calculator]]
-* [[Guessing Game|Guessing-Game]]
-
 #### Arrays
 
 * [[Sum and average of array|Sum-and-average-of-array]] 
 
-#### Flow Control
+#### If condition
+
+* [[Simple calculator|Simple-calculator]]
+
+#### Loops
+* [[Extract digits|Extract-digits]]
+* [[Fibonacci|Fibonacci]]
+* [[CozaLozaWoza|CozaLozaWoza]]
+* [[Guessing Game|Guessing-Game]]
+
+### Nested Loops
 
 * [[Print X on board|Print-X-on-board]] 
-* [[CozaLozaWoza|CozaLozaWoza]]
-* [[Fibonacci|Fibonacci]]
-* [[Extract digits|Extract-digits]]
 
 #### Strings
 
 * [[Reverse string|Reverse-string]]
-
 * [[Check if palindrome|Check-if-palindrome]] 
-
 * [[Calculate name initials|Calculate-name-initials]] 
-
 * [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]]
 
 #### Collections
