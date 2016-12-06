@@ -25,8 +25,8 @@
 * [[Is all characters of one sentence appear in another sentence|Is-all-characters-of-one-sentence-appear-in-another-sentence]]
 
 ### Nested Loops
-* [[Print X on board|Print-X-on-board]]
 * [[Multiplication table|Multiplication-Table]]
+* [[Print X on board|Print-X-on-board]]
 
 ### Methods
 * [[Search in array|Search-in-array]]
@@ -35,7 +35,7 @@
 #### Collections
 * [[Reverse a list|Reverse-a-list]]
 
-#### Final
+#### Intermediate
 * [[Hex2Bin|Hex2Bin]]
 * [[Simple encoding|Simple-encoding]]
 * [[Simple BF interpreter|Simple-BF-interpreter]]
