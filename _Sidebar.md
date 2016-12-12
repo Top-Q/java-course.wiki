@@ -34,6 +34,7 @@
 
 #### Collections
 * [[Reverse a list|Reverse-a-list]]
+* [[Remove elements from list|Remove-elements-from-list]]
 
 #### Intermediate
 * [[Hex2Bin|Hex2Bin]]
