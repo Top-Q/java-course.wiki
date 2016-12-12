@@ -34,6 +34,7 @@
 
 #### Collections
 * [[Reverse a list|Reverse-a-list]]
+* [[Remove duplicate elements from list|Remove-duplicate-elements-from-list]]
 * [[Remove elements from list|Remove-elements-from-list]]
 
 #### Intermediate
