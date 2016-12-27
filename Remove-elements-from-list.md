@@ -8,7 +8,7 @@ For example, for the list `[10, 20, 30, 40, 50, 60, 70, 80, 90]` and the interva
 public class RemoveItemsFromList {
 
 	public static List<Integer> removeNthElement(List<Integer> list, int interval) {
-		List<Integer> response = new ArrayList<Integer>(list);
+		List<Integer> response = new ArrayList<Integer>();
 		// You code here
 		return response;
 	}
