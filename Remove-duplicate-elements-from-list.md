@@ -7,7 +7,7 @@ For example, for list `[10, 10, 20, 30, 40, 50, 60, 70, 80, 90, 10, 20, 30, 40, 
 ````Java
 public class RemoveDuplicationsFromList {
 
-	public static List<Integer> RemoveDups(List<Integer> list) {
+	public static List<Integer> removeDups(List<Integer> list) {
 		List<Integer> response = new ArrayList<Integer>();
 		// Your code here
 		return response;
@@ -23,7 +23,7 @@ public class RemoveDuplicationsFromList {
 		}
 
 		System.out.println("My list : " + myList);
-		List<Integer> newList = RemoveDups(myList);
+		List<Integer> newList = removeDups(myList);
 		System.out.println("New list: " + newList);
 
 	}
