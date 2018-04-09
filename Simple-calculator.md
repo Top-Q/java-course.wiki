@@ -18,7 +18,13 @@ For this exercise you may need to use Java scanner if you will want to create an
 
 Here is a usage example that will allow you to read inputs from the user:
 
+````java
+import java.util.Scanner;
+````
+
 ~~~~~ Java
+
+
 
 Scanner scanner = new Scanner(System.in);
 System.out.println("Please write something");
